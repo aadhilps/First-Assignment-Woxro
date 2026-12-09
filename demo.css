@@ -1,0 +1,169 @@
+body {
+    background-color: rgb(16, 16, 16);
+}
+.Fullname
+{
+align-items: center;
+display: flex;
+justify-content: space-between;
+background-color: rgb(255, 200, 21);
+flex-wrap: wrap;
+padding: 20px;
+
+}
+
+.mainheading
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(0, 0, 0);
+    border-style: solid;
+    
+}
+
+.b1
+{
+    color: rgb(0, 0, 0);
+    display: inline-block;
+    transition: color 0.3s ease , transform 0.1s ease ;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: none;
+    border-bottom: 2px;
+    border-bottom-color: rgb(255, 255, 255) ;
+    border-bottom-style: solid;
+    
+}
+
+.b1:hover{
+    color: rgb(50, 85, 136);
+    transform: translateY(-2px);
+}
+
+
+.navlinks
+{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    color: rgb(255, 255, 255);
+}
+
+
+.heading2
+{
+    color: rgb(255, 200, 21);
+}
+
+.forms
+{
+align-items: start;
+color: aliceblue;
+
+}
+
+.message
+{
+    padding-left: 30px;
+}
+
+.messagebox
+{
+    margin-left: 40px;
+}
+
+.skillset
+{
+    list-style: disc;
+    color: aliceblue;
+    line-height: 1.9;
+    
+}
+
+.projects {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 750px;
+    text-align: left;
+    color: white;
+    padding-left: 20px;
+}
+
+.Aboutme {
+    max-width: 750px;
+    text-align: left;
+    color: white;
+    padding-left: 20px;
+}
+
+.Intropara
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.9;
+
+}
+
+.footerdetails
+{
+    color: aliceblue;
+}
+
+.Education{
+    color: aliceblue;
+    padding-left: 20px;
+}
+
+.Technicalskills{
+    padding-left: 20px;
+}
+
+.Contact{
+    padding-left: 20px;
+    line-height: 1.9;
+}
+
+button{
+    color: rgb(0, 0, 0);
+    background-color:rgb(255, 200, 21) ;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 700;
+    margin-left: 85px;
+    border-radius: 2px;
+    border:none;
+    transition: color 0.3s, transform 0.3s ease;
+
+}
+
+button:hover{
+    color: rgb(255, 255, 255);
+    transform: translateY(-2px)
+}
+
+.ContactMe{
+
+    padding-left: 20px;
+}
+
+.project1
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.9;
+}
+
+table{
+    border-color: rgb(255, 200, 21);
+    border-collapse: collapse;
+    text-align: center;
+    border-style: solid;
+
+}
+table th, table td{
+    border-color: rgb(255, 200, 21);
+    padding-left: 20px;
+    padding-right: 20px;
+    border-style: solid;
+}
+
+.applogos
+{
+    padding-left: 20px;
+    gap: 20px;
+    display: flex;
+}
